@@ -76,18 +76,44 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I understand software development a lot more after completing this project. I
+especially understand why it matters so much to seperate different aspects of
+a big project into different componenets like this one. This project was actually
+a huge help for me on a personal project I have been working on recently. I built
+GameCatalog to help me with a personal project of turning my old laptop into an
+all-in-one retro console. By creating this componenet separatley for this
+project, I was able to keep my JavaFX UI code, handling launching Dolphin emulator
+, and the nightmare of setting up wii remotes (it is so much worse than you
+can imagine). Creating this GameCatalog actually made debugging and working on
+my full project much easier.
+
+
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+This assignment did surface a few gaps in my knowledge of software development.
+One HUGE aspect was planning everything out. At first, I was very lost on where
+to start, but after doing some research on how to start something like this
+(and asking my dad, who works in industry), I started planning and drawing out
+how each part of the component would work together and even how the component
+would tie into my personal project overall. Throughout my time at OSU and at my
+summer internships at the Cleveland Clinic, I had always been told what to make
+and how it should work. Here, I was given absolute freedom, and it was very
+daunting at first. I also ran into some small issues, like forgetting that the
+components are not in lib by default,
+so I had to add those after flooding my screen with red after finishing
+the GameCatalogKernel file.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+This project made me enjoy the process of software development more as it gave me
+a new more structured approach to tackle any other projects in the future. Separating
+different aspects into their own components makes it SO much easier to debug. I
+am also very happy with the fact I can use this school project on my own personal
+project.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +121,42 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I would say the main skill I learned from this project was scoping. Keeping the
+component small and not worrying about the UI or Emulator made it a lot simplier
+to think about. It also will affect how I work on the rest of my retro console
+project as I will try and seperate each different part (UI, Emulation, controllers)
+into their own respective workflows
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+-Designed and implemented GameCatalog, a modular Java component built with
+separate kernel, enhanced, abstract secondary, and map-backed concrete layers
+following Design-by-Contract principles
+
+-Developed a JUnit 4 test suite covering constructors, Standard methods,
+kernel and secondary operations, edge cases, and state restoration.
+
+-Built two distinct demos that demonstrate how the component can be used
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+Building this project reinforced my career goals of being a software engineer.
+It confirmed that I really do enjoy software development and that I can use it
+to create cool things for myself like this retro console.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+Moving forward, my next step is to connect this component to my actual Java Retro
+Game Launcher on my old laptop. I can build separate components to scan for new
+ROM folders, and launching the corresponding emulator to its specific game. For
+mentors I could reach out you or any of my other CSE professors during my time at
+OSU. I could also consult my father as he is interested with progressing my skills
 
 ## Assignment Advice
 
@@ -179,3 +222,6 @@ With that said, since the type of student who will use "AI" on their component
 is unlikely to even read this section, a series of prompts are provided in the
 AGENTS.md file at the root of the repo. While the most desperate will
 certainly find workarounds, hopefully it gives everyone else a good laugh.
+
+
+
